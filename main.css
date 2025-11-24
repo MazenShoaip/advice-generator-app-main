@@ -1,0 +1,75 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Manrope", sans-serif;
+}
+
+body {
+	background-color: hsl(218, 23%, 16%);
+	/* padding: ; */
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	padding: 16px;
+}
+
+.advice {
+	flex: 1;
+	background-color: hsl(217, 19%, 24%);
+	max-width: 540px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	gap: 38px;
+	padding: 48px;
+	border-radius: 15px;
+	text-align: center;
+	position: relative;
+}
+.no {
+	color: hsl(150, 100%, 66%);
+	text-transform: uppercase;
+	font-weight: 800;
+	font-size: 12px;
+	letter-spacing: 4px;
+}
+.text {
+	color: hsl(193, 38%, 86%);
+	font-weight: 800;
+	font-size: 28px;
+}
+
+.sep {
+	width: 100%;
+	background-image: url("images/pattern-divider-desktop.svg");
+	height: 16px;
+	margin-bottom: 20px;
+	background-repeat: no-repeat;
+	background-size: contain;
+}
+.new {
+	width: 64px;
+	height: 64px;
+	background-color: hsl(150, 100%, 66%);
+	border-radius: 50%;
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	transform: translate(-50%, 50%);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+	transition: 0.4s;
+}
+.new:hover {
+	box-shadow: hsl(150, 100%, 66%) 0 0 20px 5px;
+}
+@media (max-width:400px) {
+	.sep {
+		background-image: url("images/pattern-divider-mobile.svg");
+	}
+}
